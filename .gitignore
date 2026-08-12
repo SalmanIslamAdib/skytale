@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+backend/ml/saved_models/
+data/star_catalog_cache.json
+.env
